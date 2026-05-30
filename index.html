@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poornima M. | Wanderlust & Heartwarming Motherhood Portfolio</title>
+  <meta name="description" content="Personal portfolio of Poornima M. Celebrating a passion for travel exploration and the ultimate dedication to raising my daughter.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Visual Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Backgrounds -->
+  <div class="bg-glow-container">
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+  </div>
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-glow"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="logo">
+        POORNIMA<span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">My Story</a></li>
+        <li><a href="#travels">Travel Logs</a></li>
+        <li><a href="#family">Greatest Priority</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <i class="fas fa-compass"></i>
+          <span>Wandering Soul & Loving Mother</span>
+        </div>
+        <h1 class="hero-title">
+          Wanderer by Heart, <br>
+          <span class="highlight-cyan">Exploring the World</span>.<br>
+          Mother by Choice, <br>
+          <span class="highlight-rose">Nurturing My Priority</span>.
+        </h1>
+        <p class="hero-lead">
+          I believe in capturing moments across the globe, scaling peaks of adventure, and keeping my daughter at the absolute center of my universe. Welcome to my digital journal.
+        </p>
+        <div class="hero-cta">
+          <a href="#travels" class="btn btn-primary">
+            <i class="fas fa-route"></i> Explore My Travels
+          </a>
+          <a href="#family" class="btn btn-secondary">
+            <i class="fas fa-heart"></i> My Biggest Priority
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" style="transition-delay: 0.2s;">
+        <div class="hero-canvas">
+          <!-- Floating SVGs and Icons -->
+          <div class="floating-elements">
+            <div class="floating-icon fi-1"><i class="fas fa-plane"></i></div>
+            <div class="floating-icon fi-2"><i class="fas fa-child"></i></div>
+            <div class="floating-icon fi-3"><i class="fas fa-camera"></i></div>
+          </div>
+          <!-- Abstract Compass & Heart Art -->
+          <svg viewBox="0 0 200 200" width="80%" height="80%" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="hero-grad-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#06b6d4" />
+                <stop offset="100%" stop-color="#3b82f6" />
+              </linearGradient>
+              <linearGradient id="hero-grad-rose" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f43f5e" />
+                <stop offset="100%" stop-color="#ec4899" />
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+              </filter>
+            </defs>
+            <!-- Outer Dial -->
+            <circle cx="100" cy="100" r="70" stroke="url(#hero-grad-cyan)" stroke-width="1.5" stroke-dasharray="4 8" />
+            <circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+            <!-- Compass Rose / Needle -->
+            <path d="M100 35 L108 92 L100 100 L92 92 Z" fill="url(#hero-grad-cyan)" />
+            <path d="M100 165 L108 108 L100 100 L92 108 Z" fill="rgba(255, 255, 255, 0.1)" />
+            <path d="M165 100 L108 108 L100 100 L108 92 Z" fill="rgba(255, 255, 255, 0.1)" />
+            <path d="M35 100 L92 108 L100 100 L92 92 Z" fill="rgba(255, 255, 255, 0.1)" />
+            <!-- Central Glowing Heart Symbol -->
+            <path d="M100 115 C95 105, 80 105, 80 93 C80 84, 90 80, 100 90 C110 80, 120 84, 120 93 C120 105, 105 105, 100 115 Z" 
+                  fill="url(#hero-grad-rose)" 
+                  filter="url(#glow)" 
+                  style="transform-origin: 100px 97px; animation: pulse-ring 2s infinite ease-in-out;" />
+            <!-- Compass Coordinates -->
+            <text x="96" y="28" fill="#f8fafc" font-family="Outfit" font-size="10" font-weight="700">N</text>
+            <text x="97" y="180" fill="var(--text-muted)" font-family="Outfit" font-size="10" font-weight="700">S</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Me Section -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-card-wrapper reveal">
+        <div class="about-card">
+          <div class="about-avatar-container">
+            <div class="about-avatar-inner">
+              <i class="fas fa-user-astronaut"></i>
+            </div>
+          </div>
+          <h3>Poornima M.</h3>
+          <h4>Wanderer & Dedicated Mother</h4>
+          <p class="about-para">
+            Blending the freedom of traversing the world with the profound grounding of family.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num stat-cyan">15+</span>
+              <span class="stat-label">Destinations</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num stat-rose">No. 1</span>
+              <span class="stat-label">Her Daughter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-details reveal" style="transition-delay: 0.2s;">
+        <div class="section-tag">
+          <span class="section-tag-line"></span>
+          <span>My Life's Compass</span>
+        </div>
+        <h2 class="section-title">Harmonizing Adventure & Love</h2>
+        <p class="about-story">
+          To travel is to expand the mind. To raise a child is to expand the soul.
+        </p>
+        <p class="about-para">
+          My journey is defined by two beautiful paths that feed into each other. I love traveling—discovering ancient streets, standing atop misty peaks, and immersing myself in foreign cultures. Every trip teaches me resilience, adaptability, and the grandeur of our world.
+        </p>
+        <p class="about-para">
+          Yet, no matter how far my passport takes me, my ultimate destination and greatest priority is my daughter. She is my heart, my continuous inspiration, and the foundation of everything I do. I strive to teach her that the world is a beautiful classroom, and she is capable of exploring every corner of it.
+        </p>
+        <div class="about-hobbies">
+          <div class="hobby-tag hobby-cyan"><i class="fas fa-hiking"></i> Backpacking</div>
+          <div class="hobby-tag hobby-rose"><i class="fas fa-heart"></i> Parenting</div>
+          <div class="hobby-tag hobby-gold"><i class="fas fa-camera-retro"></i> Travel Journalism</div>
+          <div class="hobby-tag hobby-cyan"><i class="fas fa-globe-asia"></i> Culture Hunting</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travel Logs Section -->
+  <section class="travels" id="travels">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <span class="section-tag-line"></span>
+          <span>The Wanderlust Chronicles</span>
+        </div>
+        <h2 class="section-title">My Footprints Across the Globe</h2>
+        <p class="section-subtitle">
+          Capturing stories, colors, and memories from the places that have shaped my perspective.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="travels-filter reveal">
+        <button class="filter-btn active" data-filter="all">All Chronicles</button>
+        <button class="filter-btn" data-filter="mountains">Mountains</button>
+        <button class="filter-btn" data-filter="coastal">Coastal</button>
+        <button class="filter-btn" data-filter="cultural">Cultural & Cities</button>
+      </div>
+
+      <!-- Travel Cards Grid -->
+      <div class="travels-grid reveal" style="transition-delay: 0.2s;">
+        <!-- Card 1: Switzerland -->
+        <div class="travel-card" data-category="mountains">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Deep Mountain Backdrop -->
+              <path d="M 0 180 L 150 60 L 260 180 Z" fill="rgba(6, 182, 212, 0.15)" />
+              <!-- Matterhorn Silhouette -->
+              <path d="M 120 180 L 220 30 L 320 180 Z" fill="rgba(6, 182, 212, 0.25)" />
+              <path d="M 220 30 L 200 60 L 220 70 L 235 60 Z" fill="#ffffff" opacity="0.9" /> <!-- Snow Peak -->
+              <path d="M 280 180 L 350 110 L 400 180 Z" fill="rgba(251, 191, 36, 0.1)" />
+              <!-- Sun / Moon Glow -->
+              <circle cx="220" cy="50" r="1.5" fill="#fff" opacity="0.8" />
+              <circle cx="80" cy="60" r="1" fill="#fff" opacity="0.5" />
+              <circle cx="340" cy="40" r="2" fill="#fff" opacity="0.6" />
+              <!-- Star lines -->
+              <path d="M 10 10 L 400 10" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Switzerland</span>
+              <span>May 2024</span>
+            </div>
+            <h3 class="travel-card-title">Peaks of Silence</h3>
+            <p class="travel-card-desc">
+              Hiking through the jaw-dropping trails of Zermatt, standing eye-to-eye with the majestic Matterhorn peak.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Alps</span>
+              <span class="travel-card-tag">Trekking</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Kyoto -->
+        <div class="travel-card" data-category="cultural">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Sun / Sunset glow -->
+              <circle cx="300" cy="90" r="55" fill="rgba(244, 63, 94, 0.15)" />
+              <!-- Kyoto Pagoda Silhouette -->
+              <path d="M 150 180 L 150 160 L 130 160 L 130 155 L 150 155 L 150 135 L 135 135 L 135 130 L 150 130 L 150 110 L 140 110 L 140 105 L 150 105 L 150 85 L 148 85 L 148 70 L 152 70 L 152 85 L 150 85" stroke="#f43f5e" stroke-width="3" fill="none" />
+              <path d="M 115 160 L 185 160 L 175 145 L 125 145 Z" fill="rgba(244, 63, 94, 0.3)" />
+              <path d="M 122 135 L 178 135 L 168 120 L 132 120 Z" fill="rgba(244, 63, 94, 0.35)" />
+              <path d="M 128 110 L 172 110 L 164 95 L 136 95 Z" fill="rgba(244, 63, 94, 0.4)" />
+              <!-- Ground/Hill -->
+              <path d="M 0 180 Q 200 160 400 180 Z" fill="#070a13" />
+              <!-- Sakura petal trails -->
+              <path d="M 50 40 Q 90 30 120 50" stroke="rgba(244,63,94,0.3)" stroke-width="1" stroke-dasharray="2 4" />
+              <circle cx="120" cy="50" r="2" fill="#f43f5e" opacity="0.8" />
+              <circle cx="60" cy="38" r="1.5" fill="#f43f5e" opacity="0.6" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Kyoto, Japan</span>
+              <span>April 2023</span>
+            </div>
+            <h3 class="travel-card-title">Whispers of Autumn & Spring</h3>
+            <p class="travel-card-desc">
+              Strolling through historic wooden shrines, bamboo groves, and witnessing the delicate cherry blossom drift.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Heritage</span>
+              <span class="travel-card-tag">Temples</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Santorini -->
+        <div class="travel-card" data-category="coastal">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Sunset Gradient -->
+              <path d="M 0 130 Q 200 110 400 130 L 400 180 L 0 180 Z" fill="rgba(251, 191, 36, 0.08)" />
+              <!-- Aegean Sea -->
+              <path d="M 0 145 Q 200 135 400 145 L 400 180 L 0 180 Z" fill="rgba(6, 182, 212, 0.2)" />
+              <!-- Greek Domes & Houses -->
+              <rect x="80" y="90" width="60" height="60" fill="rgba(255,255,255,0.8)" rx="4" />
+              <path d="M 85 90 C 85 65 135 65 135 90 Z" fill="#0284c7" />
+              <rect x="145" y="110" width="50" height="40" fill="rgba(255,255,255,0.7)" rx="2" />
+              <rect x="155" y="125" width="10" height="25" fill="#0b1120" rx="1" />
+              <!-- Cliff outline -->
+              <path d="M 0 180 L 60 100 L 100 120 L 150 90 L 220 130 L 290 80 L 400 180 Z" fill="#080c16" opacity="0.5" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Santorini, Greece</span>
+              <span>Sept 2022</span>
+            </div>
+            <h3 class="travel-card-title">Aegean Sunsets</h3>
+            <p class="travel-card-desc">
+              Overlooking the volcanic caldera as the golden sun dips behind the iconic blue domes in Oia.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Island</span>
+              <span class="travel-card-tag">Caldera</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Iceland -->
+        <div class="travel-card" data-category="mountains">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Northern lights waves -->
+              <path d="M 0 60 Q 100 20 200 70 T 400 30" stroke="rgba(20, 184, 166, 0.4)" stroke-width="15" fill="none" stroke-linecap="round" filter="blur(8px)" />
+              <path d="M 0 80 Q 120 40 240 90 T 400 50" stroke="rgba(6, 182, 212, 0.3)" stroke-width="10" fill="none" stroke-linecap="round" filter="blur(6px)" />
+              <!-- Dark Hills -->
+              <path d="M 0 180 L 80 130 L 190 180 Z" fill="#070a13" />
+              <path d="M 130 180 L 260 100 L 380 180 Z" fill="#080c16" />
+              <!-- Small starry sky -->
+              <circle cx="50" cy="30" r="1" fill="#fff" />
+              <circle cx="280" cy="35" r="1.2" fill="#fff" />
+              <circle cx="180" cy="20" r="1" fill="#fff" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Iceland</span>
+              <span>Nov 2023</span>
+            </div>
+            <h3 class="travel-card-title">Dance of Aurora</h3>
+            <p class="travel-card-desc">
+              Chasing the northern lights over frozen black sand beaches and exploring volcanic glacier caves.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Glaciers</span>
+              <span class="travel-card-tag">Aurora</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Bali -->
+        <div class="travel-card" data-category="coastal">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Warm Tropical Sunset Grid -->
+              <circle cx="200" cy="110" r="50" fill="rgba(251, 191, 36, 0.2)" />
+              <!-- Ocean Waves -->
+              <path d="M 0 160 Q 100 155 200 160 T 400 160 L 400 180 L 0 180 Z" fill="rgba(251, 191, 36, 0.15)" />
+              <!-- Palm Tree Silhouette -->
+              <path d="M 320 180 Q 290 120 270 90" stroke="#080c16" stroke-width="6" fill="none" />
+              <!-- Leaves -->
+              <path d="M 270 90 Q 230 90 220 100" stroke="#080c16" stroke-width="3" fill="none" />
+              <path d="M 270 90 Q 250 70 240 60" stroke="#080c16" stroke-width="3" fill="none" />
+              <path d="M 270 90 Q 290 65 310 65" stroke="#080c16" stroke-width="3" fill="none" />
+              <path d="M 270 90 Q 300 95 310 110" stroke="#080c16" stroke-width="3" fill="none" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Bali, Indonesia</span>
+              <span>Aug 2021</span>
+            </div>
+            <h3 class="travel-card-title">Island Tropics</h3>
+            <p class="travel-card-desc">
+              Immersing in cultural rain forests, coastal cliffs, and peaceful mornings listening to ocean tides.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Tropical</span>
+              <span class="travel-card-tag">Nature</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Rome -->
+        <div class="travel-card" data-category="cultural">
+          <div class="travel-card-art">
+            <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="180" fill="#0b1120" />
+              <!-- Colosseum Pillars Archeology -->
+              <rect x="50" y="100" width="300" height="80" fill="rgba(255,255,255,0.03)" rx="8" />
+              <!-- Roman Arches Outline -->
+              <path d="M 80 180 L 80 120 C 80 110 110 110 110 120 L 110 180" stroke="rgba(6, 182, 212, 0.4)" stroke-width="2" fill="none" />
+              <path d="M 130 180 L 130 120 C 130 110 160 110 160 120 L 160 180" stroke="rgba(6, 182, 212, 0.4)" stroke-width="2" fill="none" />
+              <path d="M 180 180 L 180 120 C 180 110 210 110 210 120 L 210 180" stroke="rgba(6, 182, 212, 0.4)" stroke-width="2" fill="none" />
+              <path d="M 230 180 L 230 120 C 230 110 260 110 260 120 L 260 180" stroke="rgba(6, 182, 212, 0.4)" stroke-width="2" fill="none" />
+              <!-- Wall Details -->
+              <path d="M 50 100 L 350 100" stroke="rgba(6, 182, 212, 0.3)" stroke-width="4" />
+              <path d="M 50 110 L 350 110" stroke="rgba(6, 182, 212, 0.3)" stroke-width="2" />
+            </svg>
+          </div>
+          <div class="travel-card-content">
+            <div class="travel-card-meta">
+              <span>Rome, Italy</span>
+              <span>Oct 2019</span>
+            </div>
+            <h3 class="travel-card-title">Echoes of the Empire</h3>
+            <p class="travel-card-desc">
+              Walking through historical ruins, learning history, and discovering centuries-old architectural marvels.
+            </p>
+            <div class="travel-card-tags">
+              <span class="travel-card-tag">Architecture</span>
+              <span class="travel-card-tag">History</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Family Section (My Daughter, Greatest Priority) -->
+  <section class="family" id="family">
+    <div class="container">
+      <div class="family-box reveal">
+        <div class="family-grid">
+          <div class="family-content">
+            <div class="family-badge">
+              <i class="fas fa-heart"></i>
+              <span>My Ultimate Priority</span>
+            </div>
+            <h2 class="family-title">
+              Nurturing Her Tomorrow, <br>
+              <span>Being Present Today</span>
+            </h2>
+            <div class="family-quote">
+              "No peak climbed, no ancient temple discovered, and no stamp on my passport can ever match the pure joy of watching my daughter grow. She is my heart, my priority, and my absolute anchor."
+            </div>
+            <p class="family-p">
+              While the wanderlust in me loves scaling new borders, motherhood is the adventure that redefined my entire universe. Every decision I make, every trip I plan, and every dream I build is focused around offering her the most loving, secure, and inspiring future possible.
+            </p>
+            
+            <!-- Interactive Notebook Tab System -->
+            <div class="priority-tabs">
+              <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="our-values">Core Values</button>
+                <button class="tab-btn" data-tab="our-adventures">Our Joy</button>
+                <button class="tab-btn" data-tab="my-letters">Letters to Her</button>
+              </div>
+              
+              <!-- Tab 1: Core Values -->
+              <div class="tab-panel active" id="our-values">
+                <div class="story-point">
+                  <i class="fas fa-compass"></i>
+                  <div class="story-point-text">
+                    <strong>Curiosity First:</strong> Teaching her to ask questions, explore nature, and view the world as a classroom.
+                  </div>
+                </div>
+                <div class="story-point">
+                  <i class="fas fa-anchor"></i>
+                  <div class="story-point-text">
+                    <strong>Unconditional Security:</strong> Ensuring she knows she has a safe harbor to return to, no matter how far she flies.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Tab 2: Our Joy -->
+              <div class="tab-panel" id="our-adventures">
+                <div class="story-point">
+                  <i class="fas fa-seedling"></i>
+                  <div class="story-point-text">
+                    <strong>Nature Hikes:</strong> Getting our boots muddy on local forest paths, teaching her the names of trees and birds.
+                  </div>
+                </div>
+                <div class="story-point">
+                  <i class="fas fa-book-open"></i>
+                  <div class="story-point-text">
+                    <strong>Storytelling Nights:</strong> Recounting legends from Japan or Swiss valleys before bedtime, bringing my travels back home to her.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Tab 3: My Letters -->
+              <div class="tab-panel" id="my-letters">
+                <p class="story-point-text" style="font-style: italic; border-left: 2px dashed rgba(244,63,94,0.4); padding-left: 1rem;">
+                  "Dear little one, may you grow up with a heart full of wonder and feet that love to wander. Remember that you are loved beyond measure, and you will always be my absolute biggest adventure."
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Motherhood Vector SVG Illustration -->
+          <div class="family-visual">
+            <div class="family-art-container">
+              <svg viewBox="0 0 300 300" class="family-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="warm-sunset" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fdba74" stop-opacity="0.15" />
+                    <stop offset="60%" stop-color="#f43f5e" stop-opacity="0.1" />
+                    <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+                  </linearGradient>
+                  <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#fde047" stop-opacity="0.6" />
+                    <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <!-- Starry Background -->
+                <circle cx="70" cy="50" r="1.2" fill="#fff" opacity="0.8" />
+                <circle cx="230" cy="70" r="1" fill="#fff" opacity="0.6" />
+                <circle cx="150" cy="30" r="1.5" fill="#fff" opacity="0.7" />
+                <circle cx="260" cy="120" r="1.2" fill="#fff" opacity="0.5" />
+                <!-- Giant Sunset Glowing Sun -->
+                <circle cx="150" cy="180" r="80" fill="url(#sun-glow)" />
+                <circle cx="150" cy="180" r="50" fill="#fde047" opacity="0.3" />
+                <!-- Hill Ground -->
+                <path d="M 0 250 Q 150 210 300 250 L 300 300 L 0 300 Z" fill="#080c16" />
+                <path d="M 0 260 Q 150 230 300 260 L 300 300 L 0 300 Z" fill="rgba(15, 23, 42, 0.8)" />
+                <!-- Loving Mother & Daughter Silhouette -->
+                <!-- Mother -->
+                <path d="M 125 240 Q 120 180 135 150 Q 140 145 138 140 C 135 138 135 130 142 125 C 148 122 153 128 152 135 C 151 140 146 142 144 146 Q 155 180 150 240 Z" fill="#f8fafc" opacity="0.9" />
+                <!-- Daughter -->
+                <path d="M 175 240 Q 170 205 178 185 Q 181 182 179 178 C 177 176 177 170 182 167 C 186 165 189 170 188 175 C 187 178 184 180 183 183 Q 190 205 185 240 Z" fill="#f8fafc" opacity="0.95" />
+                <!-- Holding Hands (Abstract Line) -->
+                <path d="M 144 185 Q 160 190 178 200" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="2 2" fill="none" opacity="0.8" />
+                <!-- Hearts floating up -->
+                <path d="M 160 155 C 158 151 152 151 152 156 C 152 161 160 162 160 165 C 160 162 168 161 168 156 C 168 151 162 151 160 155 Z" fill="var(--accent-rose)" transform="scale(0.8) translate(40, 30)" />
+                <path d="M 160 155 C 158 151 152 151 152 156 C 152 161 160 162 160 165 C 160 162 168 161 168 156 C 168 151 162 151 160 155 Z" fill="var(--accent-rose)" transform="scale(0.5) translate(140, 60)" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag tag-rose">
+          <span class="section-tag-line"></span>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="section-title">Let's Share Stories</h2>
+        <p class="section-subtitle">
+          Whether you want to discuss travel paths, sharing parenting stories, or just want to connect, feel free to drop a message.
+        </p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <!-- Contact Info Side -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <h3>Contact Details</h3>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-detail">
+                  <h4>Email Me</h4>
+                  <p>poornima@example.com</p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="contact-icon"><i class="fas fa-heart"></i></div>
+                <div class="contact-detail">
+                  <h4>Based In</h4>
+                  <p>Bengaluru, India</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Find Me Online</h3>
+            <div class="social-links">
+              <a href="#" class="social-btn hover-cyan" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-btn hover-rose" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+              <a href="#" class="social-btn hover-cyan" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn hover-rose" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glassmorphic Form Side -->
+        <div class="contact-form-container">
+          <form id="contact-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" class="form-control" placeholder="Jane Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email</label>
+                <input type="email" id="email" class="form-control" placeholder="jane@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" class="form-control" placeholder="Let's collaborate / share travel advice" required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <a href="#home" class="logo">
+        POORNIMA<span class="logo-dot"></span>
+      </a>
+      <p class="footer-text">
+        &copy; 2026 Poornima M. Made with <i class="fas fa-heart"></i> for family & adventure.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interaction Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
